@@ -54,6 +54,8 @@ Step 3에서 K-NBTC DLL을 선택하고 workers·timeout을 설정한 뒤 **Load
 
 Results에서는 Threshold(초기 **0.30**, 다른 팀 DLL은 별도 조절)를 바꾸고 CSV·HTML·Word 호환 RTF·SVG를 저장합니다. Load·Template 생성·비교·보고서 저장은 진행률과 **Stop**을 제공합니다. [GUI·지표 안내](src/GUI/readme.md) · [DLL 규약](src/Kisa/readme.md)
 
+일부 이미지 쌍만 평가하려면 [CSV 부분 평가 사용법과 예제 파일](docs/partial_evaluation/README.md)을 참고합니다. 등록 이미지 목록 CSV와 비교쌍 CSV를 불러와 Genuine 2쌍·Impostor 2쌍을 실행하는 과정을 설명합니다.
+
 ## 3. 디렉터리 구성
 
 주요 소스와 배포 폴더입니다. 빌드 cache·증강 생성물·로컬 개발 도구는 생략했습니다.

@@ -1,0 +1,5 @@
+enrollment,attempt,type
+101_1.tif,101_2.tif,Genuine
+101_1.tif,101_3.tif,Genuine
+101_1.tif,102_1.tif,Impostor
+101_1.tif,103_1.tif,Impostor
